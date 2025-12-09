@@ -1,0 +1,8 @@
+
+{
+  "name": "Dog Breed Identifier",
+  "description": "An AI-powered application that identifies dog breeds from images and provides detailed information and a chat interface for follow-up questions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
